@@ -36,7 +36,7 @@ services:
     container_name: musica_db
     restart: unless-stopped
     environment:
-      MYSQL_DATABASE: laravel_app
+      MYSQL_DATABASE: laravel
       MYSQL_ROOT_PASSWORD: root
       MYSQL_PASSWORD: laravel
       MYSQL_USER: laravel
